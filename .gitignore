@@ -1,0 +1,10 @@
+﻿*.nsp
+*.xci
+*.nsz
+*.xcz
+*.nro
+*.bin
+*.bmp
+*.7z
+*.zip
+__pycache__/
