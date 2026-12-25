@@ -10,3 +10,4 @@
 ## 3. Best-Only Switch Catalog (Supply Your Own Legal Dumps)
 - *The Legend of Zelda: Breath of the Wild* & *Tears of the Kingdom*, *Super Mario Odyssey*, *Metroid Dread*, *Metroid Prime Remastered*, *Xenoblade Chronicles: Definitive Edition / 2 / 3*, *Fire Emblem: Three Houses*, *Super Smash Bros. Ultimate*, *Mario Kart 8 Deluxe*, *Kirby and the Forgotten Land*, *Luigi's Mansion 3*, *Astral Chain*, *Bayonetta 2 & 3*, *Hollow Knight*, *Hades*.
 
+
