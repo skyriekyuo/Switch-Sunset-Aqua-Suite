@@ -1,3 +1,13 @@
+# Switch-Sunset-Aqua-Suite
+
+> **Sunset Aqua Nintendo Switch automation suite for Atmosphere, Hekate, and HTTP/FTP staging.**
+
+- **Live Multi-Theme Web Portal:** [https://skyriekyuo.github.io/Switch-Sunset-Aqua-Suite/](https://skyriekyuo.github.io/Switch-Sunset-Aqua-Suite/)
+- **Step-by-Step Setup Guide:** [STEP_BY_STEP_GUIDE.md](./STEP_BY_STEP_GUIDE.md)
+- **Included UI Themes:** iOS Dark Glass | Sunset Aqua | J.A.R.V.I.S. Spatial | Ubuntu Linux | AquaBlue 3DS
+
+---
+
 ![SWITCH SUNSET AQUA SUITE Banner](assets/banner.svg)
 
 # Switch-Sunset-Aqua-Suite
